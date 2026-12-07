@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  output: "standalone",
+  // output: "standalone",
   allowedDevOrigins: [
     "*.asia-southeast1.run.app",
     "*.run.app",
