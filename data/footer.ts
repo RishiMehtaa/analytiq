@@ -2,18 +2,16 @@
 export const footerData = {
   companyName: "AnalytIQ",
   tagline: "Project management consultancy for luxury interiors and construction.",
-  // Fill in real values. Empty fields are hidden automatically.
   contact: {
-    email: "",
-    phone: "",
-    address: "",
+    email: "tejas.mehta@analytiq.in",
+    phone: "+91 99302 53473",
+    address: "South Mumbai, Maharashtra",
   },
-  // Only anchors I know exist from the sections built so far.
-  // Add others (e.g. "#about", "#founder") once you confirm their ids.
   links: [
     { label: "Team", href: "#team" },
     { label: "Projects", href: "#projects" },
-    { label: "Testimonials", href: "#testimonials" },
+    { label: "Success Stories", href: "#testimonials" },
     { label: "Map", href: "#map" },
+    { label: "Contact Us", href: "#contact" },
   ],
 };

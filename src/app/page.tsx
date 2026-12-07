@@ -1,4 +1,4 @@
-// src/app/page.tsx
+import ScrollProgress from "@/components/layout/ScrollProgress";
 import Navbar from "@/components/layout/Navbar";
 import HeroSection from "@/components/sections/HeroSection";
 import AboutSection from "@/components/sections/AboutSection";
@@ -9,11 +9,13 @@ import ProjectsSection from "@/components/sections/ProjectsSection";
 import TestimonialsSection from "@/components/sections/TestimonialsSection";
 import MapSectionLoader from "@/components/sections/MapSectionLoader";
 import TeamSection from "@/components/sections/TeamSection";
+import ConsultationSection from "@/components/sections/ConsultationSection";
 import Footer from "@/components/sections/Footer";
 
 export default function HomePage() {
   return (
-    <main className="bg-[#0B131E] min-h-screen text-slate-100 font-sans selection:bg-[#D4AF37] selection:text-[#0B131E]">
+    <main className="min-h-screen bg-[#FAF8F5] dark:bg-[#0A121C] text-[#0F1B29] dark:text-slate-100 font-sans selection:bg-[#186A97] selection:text-white dark:selection:bg-[#E87A24] transition-colors duration-300">
+      <ScrollProgress />
       <Navbar />
       <HeroSection />
       <AboutSection />
@@ -24,12 +26,8 @@ export default function HomePage() {
       <ProjectsSection />
       <TestimonialsSection />
       <MapSectionLoader />
+      <ConsultationSection />
       <Footer />
-
-      {/* Placeholder for future phases */}
-      <section id="contact" className="py-16 text-center text-slate-500 border-t border-white/5">
-        <p className="text-sm uppercase tracking-wider">Footer (Phase 5 Placeholder)</p>
-      </section>
     </main>
   );
 }
